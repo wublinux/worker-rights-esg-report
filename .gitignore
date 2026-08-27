@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+cases/
+evidence/
+complaint-package*/
+.whistlebridge-data/
+*.eml
+send-log*.json

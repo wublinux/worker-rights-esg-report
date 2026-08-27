@@ -1,0 +1,66 @@
+name: Docker image
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test application and Web API
+        run: |
+          python -m unittest -v scripts/test_report.py web/test_app.py
+          node --check web/static/app.js
+      - name: Validate Compose and smoke-test the container
+        run: |
+          docker compose config --quiet
+          docker build --tag whistlebridge:smoke .
+          docker run --detach --rm --name whistlebridge-smoke --publish 127.0.0.1:8787:8787 whistlebridge:smoke
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            if curl --fail --silent http://127.0.0.1:8787/healthz; then
+              exit 0
+            fi
+            sleep 1
+          done
+          docker logs whistlebridge-smoke
+          exit 1
+      - name: Stop smoke container
+        if: always()
+        run: docker stop whistlebridge-smoke 2>/dev/null || true
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ghcr.io/${{ github.repository_owner }}/whistlebridge
+          tags: |
+            type=raw,value=latest,enable={{is_default_branch}}
+            type=sha,format=short
+            type=ref,event=tag
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+          build-args: |
+            VERSION=${{ github.ref_name }}

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="description" content="WhistleBridge 鸣桥：把一线证据送到有处理权限的人手里。">
+    <title>WhistleBridge · 鸣桥</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="WhistleBridge 首页">
+        <span class="brand-mark" aria-hidden="true">WB</span>
+        <span>WhistleBridge <b>鸣桥</b></span>
+      </a>
+      <div class="local-badge"><span></span> 本地运行 · 数据不上传本项目服务器</div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">WORKER RIGHTS · ESG · LISTING DISCLOSURE</p>
+          <h1>把一线证据，送到<br><em>有处理权限的人</em>手里。</h1>
+          <p class="hero-lede">不用拿到涉密供应合同。说明你为什么认为某个客户、监管机构或上市渠道可能有关，鸣桥会标注不确定性，请对方用内部记录核查。</p>
+          <div class="hero-points" aria-label="产品特点">
+            <span>事实分级</span><span>身份保护</span><span>渠道匹配</span><span>逐个确认</span>
+          </div>
+        </div>
+        <div class="bridge-visual" aria-hidden="true">
+          <div class="shore shore-left"></div>
+          <div class="shore shore-right"></div>
+          <div class="bridge-deck"></div>
+          <div class="bridge-arc arc-one"></div>
+          <div class="bridge-arc arc-two"></div>
+          <div class="signal signal-one"></div>
+          <div class="signal signal-two"></div>
+          <div class="signal signal-three"></div>
+          <p>evidence <span>→</span> remedy</p>
+        </div>
+      </section>
+
+      <section class="privacy-callout">
+        <strong>先保护人，再提交材料。</strong>
+        <span>请勿填写身份证号、家庭住址、客户代码或能识别无关员工的信息。港交所投诉表要求身份资料，并可能向被投诉方披露；系统会单独提示。</span>
+      </section>
+
+      <form id="case-form" novalidate>
+        <section class="workspace-section" aria-labelledby="step-one-title">
+          <div class="section-number">01</div>
+          <div class="section-heading">
+            <p>WHAT HAPPENED</p>
+            <h2 id="step-one-title">发生了什么？</h2>
+            <span>先写可以被单独核验的内容，不用一次讲完全部故事。</span>
+          </div>
+          <div class="form-grid two-columns">
+            <label>企业或机构名称
+              <input id="company-name" name="company-name" autocomplete="organization" required placeholder="企业法定名称">
+            </label>
+            <label>发生地点
+              <input id="location" name="location" required placeholder="城市、省份或国家">
+            </label>
+            <label>企业所在国家/地区
+              <input id="company-country" name="company-country" value="CN" maxlength="8" required>
+            </label>
+            <label>案件代号
+              <input id="case-id" name="case-id" pattern="[a-z0-9._-]{3,96}" placeholder="自动生成，可修改">
+            </label>
+          </div>
+          <div class="form-grid">
+            <label>中文概述
+              <textarea id="summary-zh" required rows="5" placeholder="例：多名员工称在入职后不久被要求签署离职文件……"></textarea>
+            </label>
+            <label>English summary
+              <textarea id="summary-en" required rows="5" placeholder="Use neutral language. Translation can be reviewed before submission."></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="workspace-section" aria-labelledby="step-two-title">
+          <div class="section-number">02</div>
+          <div class="section-heading">
+            <p>ISSUE MAP</p>
+            <h2 id="step-two-title">这是什么类型的问题？</h2>
+            <span>劳动事件和上市披露问题可以同时存在，但必须分别说明。</span>
+          </div>
+          <div class="issue-groups">
+            <fieldset>
+              <legend>劳动与供应链人权</legend>
+              <div class="chip-grid">
+                <label><input type="checkbox" name="issue" value="termination">解除或裁员</label>
+                <label><input type="checkbox" name="issue" value="alleged_coerced_resignation">疑似强迫离职</label>
+                <label><input type="checkbox" name="issue" value="forced_labour">强迫劳动</label>
+                <label><input type="checkbox" name="issue" value="retaliation">打击报复</label>
+                <label><input type="checkbox" name="issue" value="discrimination">歧视</label>
+                <label><input type="checkbox" name="issue" value="wage_violation">工资问题</label>
+                <label><input type="checkbox" name="issue" value="unsafe_workplace">职业健康安全</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>ESG、上市与证券披露</legend>
+              <div class="chip-grid chips-regulatory">
+                <label><input type="checkbox" name="issue" value="esg_disclosure_misstatement">ESG 披露疑似失实</label>
+                <label><input type="checkbox" name="issue" value="material_omission">重大事项疑似遗漏</label>
+                <label><input type="checkbox" name="issue" value="listing_document_misstatement">上市文件疑似失实</label>
+                <label><input type="checkbox" name="issue" value="listing_rule_breach">上市规则问题</label>
+                <label><input type="checkbox" name="issue" value="listed_issuer_governance">上市公司治理问题</label>
+                <label><input type="checkbox" name="issue" value="false_or_misleading_disclosure">虚假或误导性披露</label>
+                <label><input type="checkbox" name="issue" value="corporate_fraud">公司欺诈线索</label>
+                <label><input type="checkbox" name="issue" value="market_misconduct">市场失当</label>
+                <label><input type="checkbox" name="issue" value="public_offering_misconduct">公开发售问题</label>
+                <label><input type="checkbox" name="issue" value="listed_company_misconduct">上市公司不当行为</label>
+              </div>
+            </fieldset>
+          </div>
+          <label>相关上市文件、ESG 报告或公告（仅上市/证券问题填写）
+            <input id="disclosure-reference" placeholder="例：2026 年上市申请文件第 X 页 / 2025 ESG 报告“员工权益”章节">
+          </label>
+          <div class="form-grid two-columns">
+            <label>核心陈述（中文）
+              <textarea id="claim-zh" required rows="4" placeholder="只写一个可核验的陈述"></textarea>
+            </label>
+            <label>Core claim (English)
+              <textarea id="claim-en" required rows="4" placeholder="One testable proposition"></textarea>
+            </label>
+            <label>陈述状态
+              <select id="claim-status">
+                <option value="first_hand">当事人第一手陈述</option>
+                <option value="corroborated">已有其他材料佐证</option>
+                <option value="verified">已被正式材料确认</option>
+                <option value="disputed">存在争议</option>
+                <option value="unverified">尚未核实</option>
+              </select>
+            </label>
+            <label>证据来源类型
+              <select id="source-type">
+                <option value="first_hand">第一手知识</option>
+                <option value="official">政府或监管文件</option>
+                <option value="company">公司文件或公开声明</option>
+                <option value="media">媒体报道</option>
+                <option value="ngo">公益组织材料</option>
+                <option value="academic">研究材料</option>
+              </select>
+            </label>
+            <label>来源网址（可选）
+              <input id="source-url" type="url" placeholder="https://…">
+            </label>
+            <label>安全说明（无网址时填写）
+              <input id="source-note" placeholder="例：第一手工作知识，客户代码因安全原因不披露">
+            </label>
+          </div>
+        </section>
+
+        <section class="workspace-section" aria-labelledby="step-three-title">
+          <div class="section-number">03</div>
+          <div class="section-heading">
+            <p>ROUTE THE SIGNAL</p>
+            <h2 id="step-three-title">哪些渠道可能有权处理？</h2>
+            <span>选择后说明“为什么可能有关”。不需要证明合同，系统会要求对方内部核查。</span>
+          </div>
+          <div class="filter-row" role="group" aria-label="筛选渠道">
+            <button type="button" class="filter active" data-filter="all">全部</button>
+            <button type="button" class="filter" data-filter="domestic_labour">国内劳动</button>
+            <button type="button" class="filter" data-filter="supply_chain">供应链</button>
+            <button type="button" class="filter" data-filter="listing">上市/证券</button>
+            <button type="button" class="filter" data-filter="international">国际机制</button>
+          </div>
+          <div id="recipient-grid" class="recipient-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="workspace-section consent-section" aria-labelledby="step-four-title">
+          <div class="section-number">04</div>
+          <div class="section-heading">
+            <p>SAFETY GATE</p>
+            <h2 id="step-four-title">隐私与提交边界</h2>
+            <span>不同渠道的身份规则不同。没有勾选不代表不能生成材料，但可能阻止特定渠道。</span>
+          </div>
+          <div class="consent-list">
+            <label><input id="consent-identity" type="checkbox"><span><b>允许披露举报人身份</b>仅在明确需要实名的渠道使用。</span></label>
+            <label><input id="consent-third-party" type="checkbox"><span><b>允许提交必要的第三方个人资料</b>提交前仍需最小化和脱敏。</span></label>
+            <label><input id="consent-public" type="checkbox"><span><b>允许公开披露</b>仅适用于可能公开材料的透明度机制。</span></label>
+          </div>
+          <div id="token-wrap" class="token-wrap" hidden>
+            <label>本地访问令牌
+              <input id="web-token" type="password" autocomplete="current-password" placeholder="WHISTLEBRIDGE_WEB_TOKEN">
+            </label>
+          </div>
+          <div class="action-row">
+            <button id="assess-button" class="button secondary" type="button">先检查渠道</button>
+            <button id="prepare-button" class="button primary" type="submit">生成投诉包 <span>→</span></button>
+          </div>
+        </section>
+      </form>
+
+      <section id="result-section" class="result-section" hidden aria-live="polite">
+        <div class="result-heading">
+          <p>ROUTING RESULT</p>
+          <h2>渠道检查结果</h2>
+        </div>
+        <div id="status-message" class="status-message"></div>
+        <div id="assessment-results" class="assessment-results"></div>
+      </section>
+
+      <section id="package-section" class="package-section" hidden>
+        <div>
+          <p class="eyebrow">PACKAGE READY</p>
+          <h2>投诉包已在本机生成</h2>
+          <p>先下载并检查风险审查、收件人计划和每一份草稿。网页表单仍由你亲自打开提交。</p>
+        </div>
+        <a id="download-link" class="button primary" href="#">下载 ZIP <span>↓</span></a>
+        <div id="send-panel" class="send-panel" hidden>
+          <h3>发送邮件渠道</h3>
+          <p>只有已经通过检查的邮件渠道会出现在这里。输入案件代号并逐个批准。</p>
+          <div id="send-recipients"></div>
+          <label>输入案件代号确认
+            <input id="send-confirm" autocomplete="off">
+          </label>
+          <button id="send-preview" class="button secondary" type="button">发送预览</button>
+          <button id="send-now" class="button danger" type="button">确认并发送</button>
+          <div id="send-status" class="status-message"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>WhistleBridge · 鸣桥</strong> 是信息整理和路由工具，不构成法律意见，也不会暂停劳动仲裁或其他法定时限。</p>
+      <p>Web 版只接收文字与网址；本地证据附件请使用 CLI，以避免网络接口读取设备文件。</p>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

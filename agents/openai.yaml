@@ -1,0 +1,4 @@
+interface:
+  display_name: "WhistleBridge · 鸣桥"
+  short_description: "Route evidence to labour, ESG, and listing channels"
+  default_prompt: "Use $whistlebridge to assess this case, match legitimate grievance or disclosure channels, and prepare a privacy-preserving complaint package."

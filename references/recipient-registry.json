@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "notice": "Starter registry only. Re-open each official source immediately before use. Never infer a business nexus from export activity alone.",
+  "recipients": [
+    {
+      "id": "cn-12333",
+      "name": "China national human-resources public-service platform (12333)",
+      "country": "CN",
+      "channel": "web_form",
+      "url": "https://12333.gov.cn/portal/index",
+      "official_source": "https://12333.gov.cn/portal/index",
+      "last_verified": "2026-08-27",
+      "scope": "Domestic labour relations, local authority discovery, consultation, and complaint routing.",
+      "requirements": {},
+      "expected_remedy": "Local consultation, inspection routing, mediation, or referral to the competent authority.",
+      "limitations": "Procedures and jurisdiction vary locally; this does not replace arbitration or court deadlines."
+    },
+    {
+      "id": "oecd-ncp-directory",
+      "name": "OECD National Contact Point directory",
+      "country": "MULTI",
+      "channel": "directory",
+      "url": "https://www.oecd.org/en/networks/national-contact-points-for-responsible-business-conduct.html",
+      "official_source": "https://www.oecd.org/en/networks/national-contact-points-for-responsible-business-conduct.html",
+      "last_verified": "2026-08-27",
+      "scope": "Directory for non-judicial complaints alleging non-observance of the OECD Guidelines by a company operating in or from an adhering country.",
+      "requirements": {
+        "plausible_nexus": true
+      },
+      "expected_remedy": "Good offices, mediation, recommendations, and a public final statement.",
+      "limitations": "The directory is not an inbox. Select the competent NCP and follow its submission rules. NCPs do not award damages."
+    },
+    {
+      "id": "de-ncp",
+      "name": "German National Contact Point for the OECD Guidelines",
+      "country": "DE",
+      "channel": "email",
+      "email": "germanncp@bmwe.bund.de",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Artikel/Foreign-Trade/national-contact-point-ncp.html",
+      "official_source": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Artikel/Foreign-Trade/national-contact-point-ncp.html",
+      "last_verified": "2026-08-27",
+      "scope": "Specific instances concerning a connected enterprise operating in or from Germany under the OECD Guidelines.",
+      "requirements": {
+        "plausible_nexus": true
+      },
+      "expected_remedy": "Initial assessment, good offices or mediation, and a public statement with possible recommendations.",
+      "limitations": "Explain why Germany is the appropriate NCP and how the German enterprise is connected to the impact."
+    },
+    {
+      "id": "de-bafa-lksg",
+      "name": "German BAFA Supply Chain Act complaint channel",
+      "country": "DE",
+      "channel": "web_form",
+      "url": "https://www.bafa.de/DE/Lieferketten/Beschwerde_einreichen/beschwerde_einreichen_node.html",
+      "official_source": "https://www.bafa.de/DE/Lieferketten/Beschwerde_einreichen/beschwerde_einreichen_node.html",
+      "last_verified": "2026-08-27",
+      "scope": "Potential or imminent human-rights or environment-related risks or violations connected to an enterprise subject to Germany's Supply Chain Due Diligence Act or its supplier.",
+      "requirements": {
+        "plausible_nexus": true
+      },
+      "expected_remedy": "Supervisory review of the covered enterprise's due-diligence obligations.",
+      "limitations": "BAFA does not decide an individual labour compensation claim. Explain the good-faith basis for a possible link to a covered German enterprise; confidential contract proof is not required from the worker."
+    },
+    {
+      "id": "bmw-supply-chain",
+      "name": "BMW Group Human Rights Contact Supply Chain",
+      "country": "DE",
+      "channel": "email",
+      "email": "humanrights.sscm@bmwgroup.com",
+      "url": "https://www.bmwgroup.com/en/sustainability/menschenrechte.html",
+      "official_source": "https://www.bmwgroup.com/en/sustainability/menschenrechte.html",
+      "last_verified": "2026-08-27",
+      "scope": "Reports from external informants about possible infringements of BMW sustainability policies in its supplier network.",
+      "requirements": {
+        "plausible_nexus": true
+      },
+      "expected_remedy": "Supply-chain due-diligence review, supplier engagement, and possible remedial measures.",
+      "limitations": "BMW states that anonymous reports are possible. Explain the reasonable basis for routing and ask BMW to verify any non-public supplier relationship internally."
+    },
+    {
+      "id": "volkswagen-supply-chain",
+      "name": "Volkswagen Central Investigation Office",
+      "country": "DE",
+      "channel": "email",
+      "email": "io@volkswagen.de",
+      "url": "https://www.volkswagen-group.com/en/our-whistleblower-system-16041",
+      "official_source": "https://www.volkswagen-group.com/en/our-whistleblower-system-16041",
+      "last_verified": "2026-08-27",
+      "scope": "Potential violations of the Code of Conduct for Business Partners and serious human-rights or environmental risks and violations in Volkswagen's supply chain.",
+      "requirements": {
+        "plausible_nexus": true
+      },
+      "expected_remedy": "Internal investigation and supply-chain compliance response.",
+      "limitations": "Not a customer-service channel. The report should be concrete, state why a Volkswagen value-chain connection is plausible, and request internal verification where procurement details are confidential."
+    },
+    {
+      "id": "mercedes-benz-bpo",
+      "name": "Mercedes-Benz Business Practices Office whistleblower system",
+      "country": "DE",
+      "channel": "web_form",
+      "url": "https://group.mercedes-benz.com/sustainability/society-governance/compliance-integrity/bpo.html",
+      "official_source": "https://group.mercedes-benz.com/sustainability/society-governance/compliance-integrity/bpo.html",
+      "last_verified": "2026-08-27",
+      "scope": "External reports worldwide concerning suspected human-rights violations or misconduct within Mercedes-Benz or its supply chains.",
+      "requirements": {
+        "plausible_nexus": true
+      },
+      "expected_remedy": "Whistleblower intake, investigation, and supply-chain remediation where appropriate.",
+      "limitations": "Use the current portal instructions. State the good-faith routing basis; do not require the worker to disclose confidential procurement details."
+    },
+    {
+      "id": "renault-whistleblowing",
+      "name": "Renault Group confidential whistleblowing platform",
+      "country": "FR",
+      "channel": "web_form",
+      "url": "https://renault.whistleb.com/",
+      "official_source": "https://www.renaultgroup.com/en/responsability/for-a-shared-ethics/",
+      "last_verified": "2026-08-27",
+      "scope": "Good-faith reports by covered stakeholders, including co-contractors and subcontractors, concerning harm to the public interest or violations of law and company ethics.",
+      "requirements": {
+        "plausible_nexus": true
+      },
+      "expected_remedy": "Confidential intake and compliance or vigilance-plan review.",
+      "limitations": "Confirm that the reporter falls within the current platform scope. Explain any plausible commercial connection and ask Renault to verify non-public records internally."
+    },
+    {
+      "id": "hkex-listing-complaint",
+      "name": "Hong Kong Stock Exchange complaint form — listing matters",
+      "country": "HK",
+      "category": "listing_disclosure",
+      "channel": "web_form",
+      "url": "https://www.hkex.com.hk/global/exchange/~/link.aspx?_id=ae28c80edf3e42f586d310a09a99e56c&_z=z%3Fsc_lang%3Dzh-HK",
+      "official_source": "https://www.hkex.com.hk/global/exchange/~/link.aspx?_id=ae28c80edf3e42f586d310a09a99e56c&_z=z%3Fsc_lang%3Dzh-HK",
+      "last_verified": "2026-08-27",
+      "scope": "Complaints about listing matters involving a potential listing applicant, new listing applicant, listed issuer, structured product, or fixed-income product, including sufficiently particularised concerns about listing-rule or disclosure compliance.",
+      "requirements": {
+        "plausible_nexus": true,
+        "issue_any": [
+          "listing_rule_breach",
+          "listing_document_misstatement",
+          "esg_disclosure_misstatement",
+          "material_omission",
+          "listed_issuer_governance"
+        ],
+        "identity_disclosure_consent": true
+      },
+      "expected_remedy": "Assessment of whether the information substantiates a listing-matters complaint and possible regulatory follow-up under HKEX processes.",
+      "limitations": "This is not a labour-compensation channel. HKEX requires identity/contact details and consent allowing personal information to be disclosed to relevant external parties, including parties complained of. Consider a representative if retaliation risk is high."
+    },
+    {
+      "id": "hk-sfc-market-complaint",
+      "name": "Hong Kong Securities and Futures Commission market complaint",
+      "country": "HK",
+      "category": "securities_regulation",
+      "channel": "web_form",
+      "url": "https://www.sfc.hk/TC/Lodge-a-complaint/Against-intermediaries-and-market-activities",
+      "official_source": "https://www.sfc.hk/TC/Lodge-a-complaint/Against-intermediaries-and-market-activities",
+      "last_verified": "2026-08-27",
+      "scope": "Complaints concerning public offerings, market misconduct, listed-company misconduct under Hong Kong securities law, takeovers, or regulated intermediaries.",
+      "requirements": {
+        "plausible_nexus": true,
+        "issue_any": [
+          "listed_company_misconduct",
+          "market_misconduct",
+          "public_offering_misconduct",
+          "false_or_misleading_disclosure",
+          "corporate_fraud"
+        ]
+      },
+      "expected_remedy": "Regulatory assessment and possible follow-up where the legal threshold under the Securities and Futures Ordinance is met.",
+      "limitations": "The SFC does not award compensation or resolve private labour disputes. Anonymous complaints are accepted, but an anonymous complainant generally receives no follow-up beyond acknowledgement. Personal data may be disclosed where permitted or required for regulatory or law-enforcement purposes."
+    },
+    {
+      "id": "ohchr-special-procedures",
+      "name": "UN Human Rights Special Procedures submission portal",
+      "country": "UN",
+      "channel": "web_form",
+      "url": "https://spsubmission.ohchr.org/",
+      "official_source": "https://spsubmission.ohchr.org/",
+      "last_verified": "2026-08-27",
+      "scope": "Credible and detailed human-rights allegations fitting a Special Procedures mandate, particularly serious or systemic situations.",
+      "requirements": {
+        "serious_or_systemic": true,
+        "non_media_evidence": true
+      },
+      "expected_remedy": "Possible communication, urgent appeal, request for information, or public reporting by mandate holders.",
+      "limitations": "Non-judicial and non-enforceable. Names may be shared or published subject to security requests. Media-only submissions are not admissible."
+    },
+    {
+      "id": "bhrrc-company-response",
+      "name": "Business & Human Rights Resource Centre Company Response Mechanism",
+      "country": "INTL",
+      "channel": "web_form",
+      "url": "https://www.business-humanrights.org/en/from-us/company-response-mechanism/",
+      "official_source": "https://www.business-humanrights.org/en/from-us/company-response-mechanism/",
+      "last_verified": "2026-08-27",
+      "scope": "Public-interest allegations on which the Resource Centre may invite a company response and publish the exchange.",
+      "requirements": {
+        "public_interest": true,
+        "public_disclosure_consent": true
+      },
+      "expected_remedy": "Public company response and transparency, not adjudication.",
+      "limitations": "Not a regulator or private grievance channel. Use only with publishable materials and informed consent."
+    }
+  ]
+}

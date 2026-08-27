@@ -1,0 +1,64 @@
+{
+  "case_id": "company-location-year-short-label",
+  "title": "Neutral workplace case title",
+  "company": {
+    "name": "Employer legal name",
+    "country": "CN",
+    "identifiers": []
+  },
+  "incident": {
+    "country": "CN",
+    "location": "City, province",
+    "start_date": "YYYY-MM-DD",
+    "end_date": "YYYY-MM-DD",
+    "summary_zh": "用中性语言概述事件。",
+    "summary_en": "Neutral English summary reviewed by the reporter.",
+    "issue_types": [
+      "termination"
+    ],
+    "serious_or_systemic": false,
+    "public_interest": false
+  },
+  "reporter": {
+    "mode": "anonymous",
+    "reply_to": ""
+  },
+  "consent": {
+    "identity_disclosure": false,
+    "third_party_personal_data": false,
+    "public_disclosure": false
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text_zh": "一项可单独核验的事实或陈述。",
+      "text_en": "One independently testable fact or account.",
+      "status": "first_hand",
+      "source_ids": [
+        "S1"
+      ],
+      "include": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Redacted first-hand statement",
+      "publisher": "Affected worker",
+      "date": "YYYY-MM-DD",
+      "type": "first_hand",
+      "note": "First-hand account; identifying operational details withheld for safety.",
+      "contains_personal_data": false
+    }
+  ],
+  "routing_nexus": [],
+  "requested_remedies": [
+    "Investigate the reported conduct and preserve relevant records.",
+    "Prevent retaliation and provide an accessible remedy process.",
+    "Provide a written response describing findings and remedial steps."
+  ],
+  "selected_recipients": [
+    "cn-12333"
+  ],
+  "attachments": []
+}

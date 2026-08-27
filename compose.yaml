@@ -1,0 +1,31 @@
+services:
+  whistlebridge:
+    image: ghcr.io/wublinux/whistlebridge:latest
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:${WHISTLEBRIDGE_PORT:-8787}:8787"
+    environment:
+      WHISTLEBRIDGE_HOST: 0.0.0.0
+      WHISTLEBRIDGE_PORT: 8787
+      WHISTLEBRIDGE_DATA_DIR: /data
+      WHISTLEBRIDGE_WEB_TOKEN: ${WHISTLEBRIDGE_WEB_TOKEN:-}
+      WHISTLEBRIDGE_SMTP_HOST: ${WHISTLEBRIDGE_SMTP_HOST:-}
+      WHISTLEBRIDGE_SMTP_PORT: ${WHISTLEBRIDGE_SMTP_PORT:-587}
+      WHISTLEBRIDGE_SMTP_SECURITY: ${WHISTLEBRIDGE_SMTP_SECURITY:-starttls}
+      WHISTLEBRIDGE_SMTP_USERNAME: ${WHISTLEBRIDGE_SMTP_USERNAME:-}
+      WHISTLEBRIDGE_SMTP_PASSWORD: ${WHISTLEBRIDGE_SMTP_PASSWORD:-}
+      WHISTLEBRIDGE_FROM: ${WHISTLEBRIDGE_FROM:-}
+    volumes:
+      - whistlebridge-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+volumes:
+  whistlebridge-data:

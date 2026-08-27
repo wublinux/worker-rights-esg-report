@@ -1,0 +1,87 @@
+{
+  "demo_only": true,
+  "case_id": "fictional-export-worker-demo",
+  "title": "Fictional export manufacturer worker-rights case",
+  "company": {
+    "name": "Example Export Components Co., Ltd.（虚构企业）",
+    "country": "CN",
+    "identifiers": []
+  },
+  "incident": {
+    "country": "CN",
+    "location": "Example City",
+    "start_date": "2026-01-01",
+    "end_date": "2026-01-31",
+    "summary_zh": "多名员工陈述，公司在集中入职后不久要求其签署离职文件；本文件仅演示如何在无法取得涉密客户合同的情况下记录合理投递线索。",
+    "summary_en": "Several workers report that they were asked to sign separation documents shortly after group onboarding. This fictional file demonstrates reasonable routing when workers cannot access confidential customer contracts.",
+    "issue_types": [
+      "termination",
+      "alleged_coerced_resignation"
+    ],
+    "serious_or_systemic": false,
+    "public_interest": true
+  },
+  "reporter": {
+    "mode": "anonymous",
+    "reply_to": ""
+  },
+  "consent": {
+    "identity_disclosure": false,
+    "third_party_personal_data": false,
+    "public_disclosure": false
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text_zh": "多名员工称其在集中入职后不久被要求签署离职文件。",
+      "text_en": "Several workers report being asked to sign separation documents shortly after group onboarding.",
+      "status": "first_hand",
+      "source_ids": [
+        "S1"
+      ],
+      "include": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Redacted first-hand worker accounts",
+      "publisher": "Affected workers",
+      "date": "2026-01-31",
+      "type": "first_hand",
+      "note": "Identifying details and internal customer codes are withheld to protect workers.",
+      "contains_personal_data": false
+    },
+    {
+      "id": "S2",
+      "title": "Fictional employer public customer statement",
+      "publisher": "Example Export Components Co., Ltd.",
+      "date": "2025-12-01",
+      "type": "company",
+      "url": "https://example.com/fictional-customer-statement",
+      "contains_personal_data": false
+    }
+  ],
+  "routing_nexus": [
+    {
+      "recipient_id": "volkswagen-supply-chain",
+      "entity": "Volkswagen Group",
+      "relationship": "For demonstration only, the fictional employer's public statement names Volkswagen as a customer. Workers cannot verify whether a current contract or affected facility is involved.",
+      "status": "plausible",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Ask the recipient to check confidential procurement records internally; do not request contract evidence from workers."
+    }
+  ],
+  "requested_remedies": [
+    "Check internal procurement records to determine whether the employer is in the recipient's value chain.",
+    "If connected, investigate the reported conduct, prevent retaliation, and engage on remedy.",
+    "Provide a written response without requiring workers to disclose confidential customer records."
+  ],
+  "selected_recipients": [
+    "cn-12333",
+    "volkswagen-supply-chain"
+  ],
+  "attachments": []
+}

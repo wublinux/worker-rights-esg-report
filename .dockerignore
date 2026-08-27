@@ -1,0 +1,13 @@
+.git
+.github
+.DS_Store
+__pycache__
+*.py[cod]
+.env
+.env.*
+.whistlebridge-data
+cases
+evidence
+complaint-package*
+*.eml
+send-log*.json
